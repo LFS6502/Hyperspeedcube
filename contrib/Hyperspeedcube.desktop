@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
 Name=Hyperspeedcube
-Comment=Modern, beginner-friendly 3D and 4D Rubik's cube simulator
+Comment=Modern, beginner-friendly multidimensional twisty puzzle simulator
 TryExec=hyperspeedcube
 Exec=hyperspeedcube
 Terminal=false
